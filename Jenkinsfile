@@ -17,7 +17,7 @@ pipeline {
         stage('Run the script') {
             steps {
                 sh './hello.sh "Jenkins"'
-                echo 'Added through Git"
+                echo 'Added through Git'
             }
         }
         stage('Deploy') {
