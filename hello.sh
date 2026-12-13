@@ -4,7 +4,7 @@ set -euo pipefail
 
 NAME="${1:-world}"
 
-echo "Hi there, ${NAME}!"
+echo "Good evening, ${NAME}!"
 echo "Today is $(date '+%A %d %B %Y')"
 echo "Running on host: $(hostname)"
 echo "Running as user: $(whoami)"
