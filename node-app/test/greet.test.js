@@ -10,6 +10,10 @@ describe('greet', () => {
   it('says hello to a stranger when no name is given', () => {
     assert.strictEqual(greet(''), 'Hello, stranger!');
   });
+
+  it('ignores spaces around the name', () => {
+    assert.strictEqual(greet(' Nanda '),'Hello, Nanda!');
+  });
 });
 
 describe('addTax', () => {
