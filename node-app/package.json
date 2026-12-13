@@ -1,0 +1,15 @@
+{
+  "name": "node-app",
+  "version": "1.0.0",
+  "description": "A tiny Node.js app with tests, for learning Jenkins",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "mocha",
+    "test:ci": "mocha --reporter mocha-junit-reporter --reporter-options mochaFile=reports/test-results.xml"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.0",
+    "mocha-junit-reporter": "^2.2.1"
+  }
+}
