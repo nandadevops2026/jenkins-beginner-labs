@@ -4,7 +4,7 @@ function greet(name) {
   if (!name || name.trim() === '') {
     return 'Hello, stranger!';
   }
-  return `Helo, ${name.trim()}!`;
+  return `Hello, ${name.trim()}!`;
 }
 
 function addTax(price, ratePercent) {
